@@ -75,13 +75,15 @@ python3 -m jevwalk.run run --bench herb --size B --methods V2,AG  --split fresh_
 
 ## Watch a search
 
-![The local page after a finished search](images/05-replay-finished.png)
+![A replay of version 2 answering a question: it lights up the records it keeps, then gives the right answer, 15 days](images/replay.webp)
+
+A replay of a real saved run, not live speed. To open the page yourself:
 
 ```
-python3 -m jevwalk.viz --bench lme --size S     # then open http://localhost:8765
+python3 -m jevwalk.viz --bench lme --size S
 ```
 
-It draws the log as a graph and replays any saved run. It needs the datasets.
+Then go to `http://localhost:8765`. It draws the log as a graph and replays any saved run. It needs the datasets.
 
 ## Methods
 
