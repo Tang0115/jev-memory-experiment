@@ -1,6 +1,6 @@
 # Intern with a map
 
-![The intern holds a map and looks unsure in front of a web of dots](images/00-cover.png)
+![A small robot reads a map in a maze of bookshelves, with red dashed paths looping around it](images/00-cover.jpg)
 
 Can a tiny, cheap model find the right memory for an AI agent, so the agent doesn't have to dig through the whole log? We gave [Jev](https://typesafe.ai), a small model that only makes yes/no style decisions, a graph of past conversations to walk through. Then we compared it with keyword search and with an agent that searches the raw log.
 
