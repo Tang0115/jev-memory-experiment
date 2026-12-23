@@ -1,0 +1,114 @@
+[
+ {
+  "name": "Market research",
+  "desc": "market size, competitors, target audience and research reports"
+ },
+ {
+  "name": "Product vision and strategy",
+  "desc": "product goals, positioning, direction changes and vision documents"
+ },
+ {
+  "name": "Product requirements",
+  "desc": "features wanted, user stories, scope and requirements documents"
+ },
+ {
+  "name": "Technical specifications",
+  "desc": "technical specs, protocols, data formats and specification documents"
+ },
+ {
+  "name": "System design and architecture",
+  "desc": "architecture, components, design documents and design trade-offs"
+ },
+ {
+  "name": "Document review and feedback",
+  "desc": "people commenting on, reviewing or approving a draft document"
+ },
+ {
+  "name": "Planning and roadmap",
+  "desc": "timelines, milestones, priorities, sprints and who does what next"
+ },
+ {
+  "name": "Feature development",
+  "desc": "building a new feature or capability, progress updates on it"
+ },
+ {
+  "name": "Pull requests and code review",
+  "desc": "opening, reviewing, approving or merging pull requests"
+ },
+ {
+  "name": "Bug reports",
+  "desc": "a defect being reported, reproduced or described"
+ },
+ {
+  "name": "Bug fixes and resolution",
+  "desc": "a defect being fixed, verified or closed"
+ },
+ {
+  "name": "Customer issues and escalations",
+  "desc": "problems raised by named customers or companies and how they were handled"
+ },
+ {
+  "name": "Security and access control",
+  "desc": "authentication, permissions, data exposure, tokens and vulnerabilities"
+ },
+ {
+  "name": "Privacy and compliance",
+  "desc": "data protection rules, audits, consent and regulatory requirements"
+ },
+ {
+  "name": "Performance and scalability",
+  "desc": "speed, latency, load, capacity and optimisation work"
+ },
+ {
+  "name": "Reliability and monitoring",
+  "desc": "outages, alerts, logging, error handling and uptime"
+ },
+ {
+  "name": "Integrations and APIs",
+  "desc": "connections to third-party apps, webhooks, endpoints and API design"
+ },
+ {
+  "name": "Data and databases",
+  "desc": "data models, storage, pipelines, migrations and data quality"
+ },
+ {
+  "name": "AI and machine learning",
+  "desc": "models, training data, NLP, recommendations and model quality"
+ },
+ {
+  "name": "User interface and experience",
+  "desc": "screens, layouts, buttons, accessibility and usability feedback"
+ },
+ {
+  "name": "Testing and QA",
+  "desc": "test plans, test cases, automated tests and QA sign-off"
+ },
+ {
+  "name": "Release and deployment",
+  "desc": "shipping a version, rollout, rollback and release notes"
+ },
+ {
+  "name": "Documentation and training",
+  "desc": "user guides, internal docs, onboarding and training material"
+ },
+ {
+  "name": "Demos and shared links",
+  "desc": "demos, articles, blog posts and outside links shared with the team"
+ },
+ {
+  "name": "Competitor products",
+  "desc": "what rival products do and how the team's product compares"
+ },
+ {
+  "name": "Meetings and decisions",
+  "desc": "meeting discussions, decisions taken and action items assigned"
+ },
+ {
+  "name": "Team and ownership",
+  "desc": "who joined, who owns or leads a piece of work, roles and assignments"
+ },
+ {
+  "name": "Delays and changes of direction",
+  "desc": "work postponed, dropped, re-scoped or restarted and the reasons"
+ }
+]

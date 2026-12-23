@@ -1,0 +1,2 @@
+numpy
+matplotlib  # only for scripts/make_charts.py

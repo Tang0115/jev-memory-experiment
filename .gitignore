@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+/data/
+results/rows-fake/
+results/rows/errors.log
+results/report-fake.md

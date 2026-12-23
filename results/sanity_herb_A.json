@@ -1,0 +1,71 @@
+{
+ "bench": "herb",
+ "size": "A",
+ "S0_perfect_context_correct": 0.8,
+ "S0_n": 30,
+ "S0_pass": true,
+ "S1_no_context_correct": 0.0,
+ "S1_n": 30,
+ "S1_pass": true,
+ "S2_mismatched_accepted": 0,
+ "S2_n": 10,
+ "S2_pass": true,
+ "S2_detail": [
+  {
+   "question": "ActionGenie:a15",
+   "reply_from": "CollaborateForce:a2",
+   "verdict": "wrong"
+  },
+  {
+   "question": "ActionGenie:a20",
+   "reply_from": "CollaborateForce:a22",
+   "verdict": "wrong"
+  },
+  {
+   "question": "ActionGenie:a4",
+   "reply_from": "CollaborateForce:a31",
+   "verdict": "wrong"
+  },
+  {
+   "question": "ActionGenie:a9",
+   "reply_from": "CollaborationForce:a18",
+   "verdict": "wrong"
+  },
+  {
+   "question": "AnomalyForce:a18",
+   "reply_from": "CollaborationForce:a20",
+   "verdict": "wrong"
+  },
+  {
+   "question": "AnomalyForce:a21",
+   "reply_from": "CollaborationForce:a5",
+   "verdict": "wrong"
+  },
+  {
+   "question": "AnomalyForce:a24",
+   "reply_from": "CollaborationForce:a9",
+   "verdict": "wrong"
+  },
+  {
+   "question": "AnomalyForce:a32",
+   "reply_from": "ConnectForce:a14",
+   "verdict": "wrong"
+  },
+  {
+   "question": "AnomalyForce:a9",
+   "reply_from": "ConnectForce:a6",
+   "verdict": "wrong"
+  },
+  {
+   "question": "AutoTuneForce:a1",
+   "reply_from": "ConnectForce:a9",
+   "verdict": "wrong"
+  }
+ ],
+ "OR_verdicts": {
+  "correct": 24,
+  "partial": 5,
+  "wrong": 1,
+  "unparsed": 0
+ }
+}

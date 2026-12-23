@@ -1,0 +1,114 @@
+[
+ {
+  "name": "Travel and trips",
+  "desc": "planning or recalling trips, flights, hotels, itineraries and places visited"
+ },
+ {
+  "name": "Food and cooking",
+  "desc": "recipes, meal planning, baking, restaurants and things eaten or cooked"
+ },
+ {
+  "name": "Health and fitness",
+  "desc": "exercise, sport, sleep, diet, medical visits, symptoms and wellbeing"
+ },
+ {
+  "name": "Work and career",
+  "desc": "the user's job, colleagues, projects at work, job search and career moves"
+ },
+ {
+  "name": "Education and learning",
+  "desc": "courses, degrees, studying, exams, languages and skills being learned"
+ },
+ {
+  "name": "Money and shopping",
+  "desc": "purchases, prices paid, budgets, banking, subscriptions and deals"
+ },
+ {
+  "name": "Home and garden",
+  "desc": "housing, moving, furniture, decorating, repairs, cleaning and plants"
+ },
+ {
+  "name": "Family and friends",
+  "desc": "relatives, partners, friends, their names and things done with them"
+ },
+ {
+  "name": "Pets and animals",
+  "desc": "the user's pets, their care, vets, and questions about animals"
+ },
+ {
+  "name": "Hobbies and crafts",
+  "desc": "collecting, model building, painting, photography, games, music making and other pastimes"
+ },
+ {
+  "name": "Books, films and shows",
+  "desc": "things read, watched or listened to, and recommendations for them"
+ },
+ {
+  "name": "Music and concerts",
+  "desc": "songs, playlists, instruments, concerts and festivals"
+ },
+ {
+  "name": "Sports and outdoors",
+  "desc": "playing or watching sports, hiking, camping, cycling, fishing and outdoor activities"
+ },
+ {
+  "name": "Events and social plans",
+  "desc": "parties, weddings, birthdays, meetups, volunteering and community events"
+ },
+ {
+  "name": "Gifts and celebrations",
+  "desc": "presents bought or planned, holidays and special occasions"
+ },
+ {
+  "name": "Technology and devices",
+  "desc": "phones, computers, smart home devices, apps and fixing technical problems"
+ },
+ {
+  "name": "Software and coding",
+  "desc": "writing or debugging code, scripts, spreadsheets, data and software tools"
+ },
+ {
+  "name": "Writing and content",
+  "desc": "drafting or editing essays, stories, emails, posts, outlines and scripts"
+ },
+ {
+  "name": "Business and marketing",
+  "desc": "running a business, sales, marketing, customers and startups"
+ },
+ {
+  "name": "Cars and transport",
+  "desc": "vehicles, car service and repairs, commuting and public transport"
+ },
+ {
+  "name": "Fashion and personal care",
+  "desc": "clothes, shoes, accessories, jewellery, grooming and beauty"
+ },
+ {
+  "name": "Schedules and routines",
+  "desc": "daily plans, appointments, deadlines, habits and to-do lists"
+ },
+ {
+  "name": "Personal facts and milestones",
+  "desc": "the user's own details: age, home town, dates of life events, achievements and totals"
+ },
+ {
+  "name": "Preferences and opinions",
+  "desc": "what the user likes, dislikes, prefers or has decided to choose"
+ },
+ {
+  "name": "Science and nature",
+  "desc": "general questions about science, animals, plants, space and the environment"
+ },
+ {
+  "name": "History, culture and society",
+  "desc": "general questions about history, religion, politics, art and culture"
+ },
+ {
+  "name": "Law, insurance and paperwork",
+  "desc": "contracts, claims, taxes, official forms and legal questions"
+ },
+ {
+  "name": "Mind and relationships advice",
+  "desc": "stress, motivation, mental health, and advice about dealing with people"
+ }
+]

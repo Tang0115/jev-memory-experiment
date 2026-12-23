@@ -1,0 +1,71 @@
+{
+ "bench": "lme",
+ "size": "S",
+ "S0_perfect_context_correct": 0.898,
+ "S0_n": 225,
+ "S0_pass": true,
+ "S1_no_context_correct": 0.009,
+ "S1_n": 225,
+ "S1_pass": true,
+ "S2_mismatched_accepted": 0,
+ "S2_n": 10,
+ "S2_pass": true,
+ "S2_detail": [
+  {
+   "question": "001be529",
+   "reply_from": "91b15a6e",
+   "verdict": "wrong"
+  },
+  {
+   "question": "031748ae",
+   "reply_from": "92a0aa75",
+   "verdict": "wrong"
+  },
+  {
+   "question": "06878be2",
+   "reply_from": "945e3d21",
+   "verdict": "wrong"
+  },
+  {
+   "question": "06db6396",
+   "reply_from": "94f70d80",
+   "verdict": "wrong"
+  },
+  {
+   "question": "07741c45",
+   "reply_from": "982b5123",
+   "verdict": "wrong"
+  },
+  {
+   "question": "0862e8bf",
+   "reply_from": "9a707b81",
+   "verdict": "wrong"
+  },
+  {
+   "question": "08e075c7",
+   "reply_from": "9a707b82",
+   "verdict": "wrong"
+  },
+  {
+   "question": "09ba9854",
+   "reply_from": "9bbe84a2",
+   "verdict": "wrong"
+  },
+  {
+   "question": "09d032c9",
+   "reply_from": "a08a253f",
+   "verdict": "wrong"
+  },
+  {
+   "question": "0a34ad58",
+   "reply_from": "a11281a2",
+   "verdict": "wrong"
+  }
+ ],
+ "OR_verdicts": {
+  "correct": 202,
+  "partial": 3,
+  "wrong": 20,
+  "unparsed": 0
+ }
+}
