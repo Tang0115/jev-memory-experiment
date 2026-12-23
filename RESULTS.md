@@ -175,7 +175,32 @@ All miss. Version 1's 73% and 95% would be higher at full prompt prices.
 | Version 2 against version 1 with n=200 | 200 `fresh` | No |
 | Jev reads everything | the same 100, large work log | No. Run last, after version 2's results were known |
 | How the question to Jev is worded (60% lost, 91% kept) | 52 development questions, small chat log | Yes, practice |
+| Saved notes against a fresh agent | 120 unused, in no earlier split (`results/trails/questions.json`) | No |
 | Same-team channels (51% to 89%) | 40 already used questions | Yes, practice |
+
+## Saved notes: can a search start from earlier ones?
+
+Large work log, 120 unused answerable questions, 10 products with 12 questions each. Both sides are the file-search agent. "Cold" starts fresh every time. "Trails" leaves a note of at most 80 words after each search and sees the notes and files looked at from earlier questions on the same product, right or wrong. Dollars are Claude at API prices without the grader, and include reading and writing the notes. "Place" is the question's position within its product.
+
+| Questions | n | Right, cold | Right, trails | $ cold | $ trails | $ change | Token change | Turns cold | Turns trails |
+|---|---|---|---|---|---|---|---|---|---|
+| all | 120 | 54% | 64% | 0.1628 | 0.1397 | -14% | -18% | 13.9 | 11.4 |
+| place 1 to 1 | 10 | 60% | 70% | 0.1614 | 0.1646 | +2% | +4% | 15.0 | 13.4 |
+| place 2 to 4 | 30 | 47% | 63% | 0.1669 | 0.1673 | +0% | +2% | 13.8 | 13.0 |
+| place 5 to 8 | 40 | 57% | 70% | 0.1573 | 0.1321 | -16% | -27% | 13.4 | 11.6 |
+| place 9 to 12 | 40 | 55% | 57% | 0.1657 | 0.1204 | -27% | -30% | 14.1 | 9.6 |
+| company | 16 | 69% | 69% | 0.1708 | 0.1347 | -21% | -31% | 12.6 | 7.9 |
+| content | 42 | 52% | 62% | 0.1696 | 0.1504 | -11% | -15% | 14.7 | 12.7 |
+| person | 47 | 47% | 57% | 0.1636 | 0.1395 | -15% | -20% | 13.8 | 11.8 |
+| pr | 12 | 67% | 83% | 0.1442 | 0.1230 | -15% | -8% | 13.8 | 11.4 |
+| url | 3 | 67% | 100% | 0.0887 | 0.0869 | -2% | +2% | 11.0 | 6.7 |
+
+- **Cost mark (at least 25% cheaper): missed.** 14% cheaper, 95% interval 7% to 20%.
+- **Accuracy mark (at most 3 points worse): passed.** 10 points better, 95% interval +3 to +17. Only trails right on 16 questions, only cold right on 4 (exact paired test, p=0.012). The gain was not predicted, so it needs a repeat.
+- The first question in each product has no earlier notes. Without those 10, the scores are 59 and 70 right of 110, and trails cost 16% less.
+- Intervals draw whole products, because questions in a chain depend on each other. With only 10 products they are rough.
+- The savings by position are small groups and noisy.
+- Limits: notes came only from the right product, so finding the right note was not tested. HERB often asks several questions about one issue, which favours notes. No unanswerable questions were included. One run per question.
 
 ## Limits
 

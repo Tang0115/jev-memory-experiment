@@ -24,6 +24,7 @@ Share of **answerable** questions graded fully correct, on questions no method w
 - **Cost on the large work log:** version 2 cost $0.136 a question and the agent $0.183. Per *right* answer, version 2 cost more: $0.345 against $0.275.
 - **Jev reading all 38,600 records for every question:** 28% right, at $0.34 a question.
 - **Cheap one first, agent as backup:** 88% against the agent's 90% on the large chat log, for about 73% of the cost. That cost is a little flattering, because version 1 often reused text another method had already paid to cache. Our target was half, so it missed either way.
+- **Letting the agent leave notes for the next search:** right answers went from 54% to 64%, and it cost 14% less. Our target was 25% less.
 
 Everything, with intervals and paired tests, is in [RESULTS.md](RESULTS.md). How it was set up, the pass marks and what changed along the way are in [METHOD.md](METHOD.md).
 
@@ -35,6 +36,7 @@ Every answer, grade and cost is saved in `results/rows/`, one JSON line per ques
 pip install -r requirements.txt
 python3 -m jevwalk.report --split fresh_agent   # tables; also: test, dev, agent, fresh
 python3 scripts/cost_and_uncertainty.py         # cost per right answer, intervals
+python3 -m jevwalk.trails report                # the test with saved notes
 python3 scripts/make_charts.py                  # charts and results/benchmark-results.csv
 ```
 

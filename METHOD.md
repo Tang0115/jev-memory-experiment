@@ -78,6 +78,12 @@ If one failed, we would stop and fix the test. All passed.
 - "Jev reads everything" (JS) on the large work log ran last, after version 2's results were known.
 - That run was restarted part-way because of a network fault. Requests and method did not change, but its timings are not reliable.
 
+**Saved notes**
+- Added last, after all the results above. The questions had not been used before, and the pass marks were set before the run: at least 25% cheaper than the same agent starting fresh, and at most 3 points less accurate.
+- Nothing from the grader reached the agent, so wrong notes were passed on too.
+- Both sides read one shared, read-only copy of the log, where the earlier agent runs each had their own.
+- A pilot on 3 `dev` questions led to one fix in how cited files are read.
+
 **Not in this repo**
 - The invalid rows from before the two pilot fixes.
 - An unfinished version 3. We stopped it after 6 practice questions and drew nothing from it.
